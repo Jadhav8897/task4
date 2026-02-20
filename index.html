@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Neon Chat App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="login" id="loginBox">
+    <h2>⚡ Neon Chat</h2>
+    <input id="username" placeholder="Enter username">
+    <input id="room" placeholder="Room name">
+    <button onclick="join()">Join Chat</button>
+</div>
+
+<div class="chat" id="chatBox">
+    <div class="sidebar">
+        <h3>Online Users</h3>
+        <ul id="userList"></ul>
+    </div>
+
+    <div class="main">
+        <div id="messages"></div>
+
+        <div class="inputBox">
+            <input id="msg" placeholder="Type message">
+            <button onclick="send()">Send</button>
+        </div>
+    </div>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
